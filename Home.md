@@ -15,4 +15,6 @@ Ein Spieler ist ein Bot der an den Server angemeldet wurde und seiner implementi
 Der Server wird in Go programmiert.
 
 **Server starten**  
-$ go run start.go Game.go
+$ go run start.go Game.go  
+
+Per Telnet auf Port 5000 verbinden.
