@@ -11,3 +11,8 @@ Eine Runde dauert so lange bis alle Spieler ihren nächsten Zug übermittelt hab
 **Spieler**
 Ein Spieler ist ein Bot der an den Server angemeldet wurde und seiner implementierten Strategie teilnimmt.
 
+## Bomberman-Server
+Der Server wird in Go programmiert.
+
+**Server starten**  
+$ go run start.go Game.go
