@@ -8,7 +8,7 @@ Das Spiel wird mit einer definierten Anzahl Runden gestartet. Spieler melden sic
 **Runde**  
 Eine Runde dauert so lange bis alle Spieler ihren nächsten Zug übermittelt haben.
 
-**Spieler**
+**Spieler**  
 Ein Spieler ist ein Bot der an den Server angemeldet wurde und mit seiner implementierten Strategie teilnimmt.
 
 ## Bomberman-Server
