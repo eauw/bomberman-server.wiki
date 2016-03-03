@@ -11,12 +11,12 @@ Eine Runde dauert so lange bis alle Spieler ihren nächsten Zug übermittelt hab
 **Spieler**  
 Ein Spieler ist ein Bot der an den Server angemeldet wurde und mit seiner implementierten Strategie teilnimmt.
 
-**Spielzüge**
+**Spielzüge**  
 Mögliche Spielzüge:  
 - Bewegung in eine Richtung (oben, unten, links oder rechts)
 - werfen einer Bombe
 
-**Map**
+**Map**  
 Die Map (gesamtes Spielfeld) ist eine quadratische Karte bestehend aus einer vorgegebenen Anzahl Felder. Ein Feld ist entweder frei oder ein Hindernis. Spieler können nur freie Felder betreten. Es können mehrere Spieler gleichzeitig auf dem selben freien Feld stehen. Hindernisse können mit Bomben entfernt werden. 
 
 ## Bomberman-Server
