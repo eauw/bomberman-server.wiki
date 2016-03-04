@@ -20,9 +20,11 @@ Mögliche Spielzüge:
 Die Map (gesamtes Spielfeld) ist eine quadratische Karte bestehend aus einer vorgegebenen Anzahl Felder. Ein Feld ist entweder frei oder ein Hindernis. Spieler können nur freie Felder betreten. Es können mehrere Spieler gleichzeitig auf dem selben freien Feld stehen. Hindernisse können mit Bomben entfernt werden. 
 
 ## Bomberman-Server
-Der Server wird in Go programmiert.
-
-**Server starten**  
-$ go run start.go Game.go  
+Der Server wird in Go (1.6) programmiert.  
+Beispiel-Workspace:  
+$HOME/go/src/bomberman-server (bomberman-server-directory)  
+ 
+1. Anwendung bauen: $ go install <bomberman-server-directory>
+2. Server starten: in $HOME/go/bin/bomberman-server
 
 Per Telnet auf Port 5000 verbinden.
