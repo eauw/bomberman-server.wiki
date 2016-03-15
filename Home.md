@@ -17,7 +17,10 @@ Mögliche Spielzüge:
 - werfen einer Bombe
 
 **Map**  
-Die Map (gesamtes Spielfeld) ist eine quadratische Karte bestehend aus einer vorgegebenen Anzahl Felder. Ein Feld ist entweder frei oder ein Hindernis. Spieler können nur freie Felder betreten. Es können mehrere Spieler gleichzeitig auf dem selben freien Feld stehen. Hindernisse können mit Bomben entfernt werden. 
+Die Map (gesamtes Spielfeld) ist eine quadratische Karte bestehend aus einer vorgegebenen Anzahl Felder. Ein Feld ist entweder frei oder ein Hindernis. Spieler können nur freie Felder betreten. Es können mehrere Spieler gleichzeitig auf dem selben freien Feld stehen. Hindernisse können mit Bomben entfernt werden. Ein Feld kann ein Special beinhalten das von Spielern eingesammelt werden kann.
+
+**Special**  
+Specials werden zufällig auf dem Spielfeld verteilt und können von Spielern eingesammelt werden. Während ein Spieler ein Special hat er besondere Funktionen wie z.B. erhöhte Reichweite seiner Bomben.
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
