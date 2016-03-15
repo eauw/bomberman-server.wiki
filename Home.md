@@ -19,6 +19,9 @@ Mögliche Spielzüge:
 **Map**  
 Die Map (gesamtes Spielfeld) ist eine quadratische Karte bestehend aus einer vorgegebenen Anzahl Felder. Ein Feld ist entweder frei oder ein Hindernis. Spieler können nur freie Felder betreten. Es können mehrere Spieler gleichzeitig auf dem selben freien Feld stehen. Hindernisse können mit Bomben entfernt werden. Ein Feld kann ein Special beinhalten das von Spielern eingesammelt werden kann.
 
+**Bombe**  
+Bomben können auf dem Feld auf dem sich der Spieler gerade befindet abgelegt werden. Nach einer bestimmten Anzahl Runden zünden sie sich selbst und erzeugen einen Strahl in alle vier Himmelsrichtungen. Hindernisse oder Specials die von einem Strahl getroffen werden, werden zerstört. Spieler die von einem Strahl getroffen werden, werden für eine bestimmte Anzahl Runden gelähmt.
+
 **Special**  
 Specials werden zufällig auf dem Spielfeld verteilt und können von Spielern eingesammelt werden. Während ein Spieler ein Special hat er besondere Funktionen wie z.B. eine erhöhte Reichweite seiner Bomben.
 
