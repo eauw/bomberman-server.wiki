@@ -23,7 +23,13 @@ Die Map (gesamtes Spielfeld) ist eine quadratische Karte bestehend aus einer vor
 Bomben können auf dem Feld auf dem sich der Spieler gerade befindet abgelegt werden. Nach einer bestimmten Anzahl Runden zünden sie sich selbst und erzeugen einen Strahl in alle vier Himmelsrichtungen. Hindernisse oder Specials die von einem Strahl getroffen werden, werden zerstört. Spieler die von einem Strahl getroffen werden, werden für eine bestimmte Anzahl Runden gelähmt.
 
 **Special**  
-Specials werden zufällig auf dem Spielfeld verteilt und können von Spielern eingesammelt werden. Während ein Spieler ein Special hat er besondere Funktionen wie z.B. eine erhöhte Reichweite seiner Bomben.
+Specials werden zufällig auf dem Spielfeld verteilt und können von Spielern eingesammelt werden.  
+Folgende Specials gibts es:  
+- Bombenstrahlreichweite erhöhen
+- Anzahl der Bomben erhöhen
+- Schutz vor Bombenstrahl
+
+Alle Spieler die gleichzeitig ein Feld mit einem Special betreten bekommen das Special.  
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
