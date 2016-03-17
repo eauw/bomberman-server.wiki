@@ -11,6 +11,9 @@ Eine Runde dauert so lange bis alle Spieler ihren nächsten Zug übermittelt hab
 **Spieler**  
 Ein Spieler ist ein Bot der an den Server angemeldet wurde und mit seiner implementierten Strategie teilnimmt.
 
+**Fuchs**  
+Anfangs wird ein Spieler per Zufall zum Fuchs und kassiert pro Runde Punkte. Wird er von einem anderen Spieler gefangen, wird dieser andere Spieler zum Fuchs und an eine andere Position im Spielfeld teleportiert. Fangen mehrere Spieler den Fuchs gleichzeitig wird der Spieler zum Fuchs dessen Befehl am schnellsten eingegeben wurde.
+
 **Spielzüge**  
 Mögliche Spielzüge:  
 - bewegen (oben, unten, links oder rechts)
