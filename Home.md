@@ -13,14 +13,15 @@ Ein Spieler ist ein Bot der an den Server angemeldet wurde und mit seiner implem
 
 **Spielzüge**  
 Mögliche Spielzüge:  
-- Bewegung in eine Richtung (oben, unten, links oder rechts)
-- werfen einer Bombe
+- bewegen (oben, unten, links oder rechts)
+- Bombe werfen
+- aussetzen
 
 **Map**  
 Die Map (gesamtes Spielfeld) ist eine quadratische Karte bestehend aus einer vorgegebenen Anzahl Felder. Ein Feld ist entweder frei oder ein Hindernis. Spieler können nur freie Felder betreten. Es können mehrere Spieler gleichzeitig auf dem selben freien Feld stehen. Hindernisse können mit Bomben entfernt werden. Ein Feld kann ein Special beinhalten das von Spielern eingesammelt werden kann.
 
 **Bombe**  
-Bomben können von einem Spieler auf ein bestimmtes Feld geworfen werden. Nach einer bestimmten Anzahl Runden zünden sie sich selbst und erzeugen einen Strahl in alle vier Himmelsrichtungen. Zerstörbare Wände oder Specials die von einem Strahl getroffen werden, werden vernichtet. Spieler die von einem Strahl getroffen werden, werden für eine bestimmte Anzahl Runden gelähmt.
+Bomben können von einem Spieler auf ein bestimmtes Feld geworfen werden. Nach einer bestimmten Anzahl Runden zünden sie sich selbst und erzeugen einen Strahl in alle vier Himmelsrichtungen. Zerstörbare Wände oder Specials die von einem Strahl getroffen werden, werden vernichtet. Spieler die von einem Strahl getroffen werden, werden für eine bestimmte Anzahl Runden gelähmt. Liegen mehrere Bomben auf dem gleichen Feld löst die Bombe die zuerst explodiert auch alle anderen Bomben auf dem Feld und in Reichweite aus. Somit ist bei mehreren Bomben die Bombe mit der größten Reichweite entscheidend.
 
 **Special**  
 Specials werden zufällig auf dem Spielfeld verteilt und können von Spielern eingesammelt werden.  
@@ -30,6 +31,10 @@ Folgende Specials gibts es:
 - Schutz vor Bombenstrahl
 
 Alle Spieler die gleichzeitig ein Feld mit einem Special betreten bekommen das Special.  
+
+**Wände**  
+- Zerstörbare Wände: Können durch Bombenstrahlen vernichtet werden und ggf. ein Special freilegen
+- Unzerstörbare Wände: Können nicht vernichtet werden und somit als Schutz dienen
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
