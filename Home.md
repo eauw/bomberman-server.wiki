@@ -41,7 +41,7 @@ Specials werden im Spielverlauf immer wieder an zufälligen Positionen erzeugt.
 - Zerstörbare Wände: Können durch Bombenstrahlen vernichtet werden und ggf. ein Special freilegen
 - Unzerstörbare Wände: Können nicht vernichtet werden und somit als Schutz dienen
 
-**Ende**
+**Ende**  
 Das Spiel endet nach der vorgegebenen Anzahl Runden.  
 
 ## Bomberman-Server
