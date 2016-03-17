@@ -28,12 +28,14 @@ Bomben können von einem Spieler auf ein bestimmtes Feld geworfen werden. Nach e
 
 **Special**  
 Specials werden zufällig auf dem Spielfeld verteilt und können von Spielern eingesammelt werden.  
+  
 Folgende Specials gibts es:  
 - Bombenstrahlreichweite erhöhen
 - Anzahl der Bomben erhöhen
 - Schutz vor Bombenstrahl
 
-Alle Spieler die gleichzeitig ein Feld mit einem Special betreten bekommen das Special.  
+Alle Spieler die gleichzeitig ein Feld mit einem Special betreten bekommen das Special. Nachdem ein Special aufgesammelt wurde verschwindet es.  
+Specials werden im Spielverlauf immer wieder an zufälligen Positionen erzeugt.  
 
 **Wände**  
 - Zerstörbare Wände: Können durch Bombenstrahlen vernichtet werden und ggf. ein Special freilegen
