@@ -44,6 +44,15 @@ Specials werden im Spielverlauf immer wieder an zufälligen Positionen erzeugt.
 **Ende**  
 Das Spiel endet nach der vorgegebenen Anzahl Runden.  
 
+## Bedienung
+
+Prinzipiell kann ein angemeldeter Bot/Spieler ein einfacher Telnet-Client sein der Befehle (Strings) an den Server überträgt.  
+
+Folgende Befehle kann der Server verarbeiten:  
+|Zeichen|Bedeutung|
+|:-:|-:|
+|a|Nach links gehen|
+
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
 Beispiel-Workspace:  
