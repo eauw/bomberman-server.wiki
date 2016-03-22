@@ -52,10 +52,10 @@ Folgende Befehle kann der Server verarbeiten:
 
 | Zeichen       | Befehl        |
 | ------------- |:-------------:|
-| w             | right-aligned |
-| a             | centered      |
-| s             | are neat      |
-| d             | are neat      |
+| w             | nach oben gehen |
+| a             | nach links gehen      |
+| s             | nach unten gehen      |
+| d             | nach rechts gehen      |
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
