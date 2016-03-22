@@ -49,10 +49,11 @@ Das Spiel endet nach der vorgegebenen Anzahl Runden.
 Prinzipiell kann ein angemeldeter Bot/Spieler ein einfacher Telnet-Client sein der Befehle (Strings) an den Server überträgt.  
 
 Folgende Befehle kann der Server verarbeiten:  
-
-| Zeichen | Bedeutung |
-| - | - |
-| a | Nach links gehen |
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
