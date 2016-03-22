@@ -49,6 +49,7 @@ Das Spiel endet nach der vorgegebenen Anzahl Runden.
 Prinzipiell kann ein angemeldeter Bot/Spieler ein einfacher Telnet-Client sein der Befehle (Strings) an den Server überträgt.  
 
 Folgende Befehle kann der Server verarbeiten:  
+
 | Zeichen | Bedeutung |
 | - | - |
 | a | Nach links gehen |
