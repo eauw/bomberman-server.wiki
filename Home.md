@@ -50,7 +50,7 @@ Prinzipiell kann ein angemeldeter Bot/Spieler ein einfacher Telnet-Client sein d
 
 Folgende Befehle kann der Server verarbeiten:  
 | Zeichen | Bedeutung |
-|:-:|-:|
+| - | - |
 | a | Nach links gehen |
 
 ## Bomberman-Server
