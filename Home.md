@@ -50,11 +50,12 @@ Prinzipiell kann ein angemeldeter Bot/Spieler ein einfacher Telnet-Client sein d
 
 Folgende Befehle kann der Server verarbeiten:  
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Zeichen       | Befehl        |
+| ------------- |:-------------:|
+| w             | right-aligned |
+| a             | centered      |
+| s             | are neat      |
+| d             | are neat      |
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
