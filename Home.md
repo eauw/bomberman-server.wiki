@@ -56,6 +56,7 @@ Folgende Befehle kann der Server verarbeiten:
 | a             | nach links gehen      |
 | s             | nach unten gehen      |
 | d             | nach rechts gehen      |
+| b[i][d]       | Bombe i Felder in Richtung d werfen |
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
