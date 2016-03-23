@@ -59,6 +59,11 @@ Folgende Befehle kann der Server verarbeiten:
 | b[i][d]       | Bombe i Felder in Richtung d werfen | b3w für 4 Felder nach oben |
 | n             | nichts tun                          |                            |
 | q             | Verbindung zu Server trennen        |                            |
+  
+Bei ungültigen Befehlen geschieht nichts.  
+**Ausnahmen:**  
+Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen die Bombe stattdessen auf die eigene Position. Wenn die eigene Reichweite 4 beträgt, man aber z.B. b7w sendet wird die nächsthöchste Reichweite verwendet, also b4w.  
+
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
