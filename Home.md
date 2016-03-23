@@ -50,13 +50,14 @@ Prinzipiell kann ein angemeldeter Bot/Spieler ein einfacher Telnet-Client sein d
 
 Folgende Befehle kann der Server verarbeiten:  
 
-| Zeichen       | Befehl        |
-| ------------- |:-------------:|
-| w             | nach oben gehen |
-| a             | nach links gehen      |
-| s             | nach unten gehen      |
-| d             | nach rechts gehen      |
-| b[i][d]       | Bombe i Felder in Richtung d werfen |
+| Zeichen       | Befehl        | Kommentar |
+| ------------- |:-------------:|:---------:|
+| w             | nach oben gehen | |
+| a             | nach links gehen      | |
+| s             | nach unten gehen      | |
+| d             | nach rechts gehen      | |
+| [d][i]        | Bombe i Felder in Richtung d werfen | W4 für 4 Felder nach oben |
+| 
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
