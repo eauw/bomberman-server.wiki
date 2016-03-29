@@ -69,7 +69,7 @@ Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen d
 
 1. Nachdem sich die Spieler verbunden haben bekommt jeder Spieler den Spielstatus zurück:
 
-`Runde: 1/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
+<pre>Runde: 1/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
 
 
 _|_|w|_|_|_|w|_|_|_|_|_|_|_|_|b|_|_|_|_|
@@ -95,7 +95,7 @@ _|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|
 
 Name:		Punkte:	Feld:
 Player2	0	i18 j18
-Player1	0	i16 j0`
+Player1	0	i16 j0</pre>
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
