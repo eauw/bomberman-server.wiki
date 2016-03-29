@@ -61,6 +61,7 @@ Folgende Befehle kann der Server verarbeiten:
 | q             | Verbindung zu Server trennen        |                            |
   
 Bei ungültigen Befehlen geschieht nichts.  
+  
 **Ausnahmen:**  
 Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen die Bombe stattdessen auf die eigene Position. Wenn die eigene Reichweite 4 beträgt, man aber z.B. b7w sendet wird die nächsthöchste Reichweite verwendet, also b4w.  
 
