@@ -134,6 +134,8 @@ b
 3. Player 2 sendet "a" an den Server. Beide Spieler erhalten den neuen Status nachdem die Befehle abgearbeitet wurden:  
 <pre>a
 
+***********************************************************
+
 Runde: 1/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
 
 
@@ -160,7 +162,8 @@ _|_|_|_|w|_|_|_|_|_|W|_|_|_|_|_|_|_|_|w|
 
 Name:	Punkte:	Feld:
 Player1	1	i11 j0
-Player2	0	i7 j5</pre>
+Player2	0	i7 j5
+</pre>
   
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
