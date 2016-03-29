@@ -131,7 +131,7 @@ b
 b
 </pre>
 
-3. Player 2 sendet "a" an den Server. Beide Spieler erhalten den neuen Status nachdem die Befehle abgearbeitet wurden:
+3. Player 2 sendet "a" an den Server. Beide Spieler erhalten den neuen Status nachdem die Befehle abgearbeitet wurden:  
 <pre>a
 
 Runde: 1/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
