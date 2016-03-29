@@ -67,7 +67,7 @@ Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen d
 
 ## Beispiel  
 
-1. Nachdem sich die Spieler verbunden haben bekommt jeder Spieler den Spielstatus zurück:
+Nachdem sich die Spieler verbunden haben bekommt jeder Spieler den Spielstatus zurück:
 
 ```text
 Runde: 1/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
@@ -99,7 +99,7 @@ Player1	0	i11 j0
 Player2	0	i7 j6
 ```
 
-2. Player 1 sendet "b" an den Server:
+Player 1 sendet "b" an den Server:
 ```text
 Runde: 1/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
 
@@ -134,7 +134,7 @@ b
 b
 ```
 
-3. Player 2 sendet "a" an den Server. Beide Spieler erhalten den neuen Status nachdem die Befehle abgearbeitet wurden:  
+Player 2 sendet "a" an den Server. Beide Spieler erhalten den neuen Status nachdem die Befehle abgearbeitet wurden:  
 ```text
 a
 
@@ -170,7 +170,7 @@ Player2	0	i7 j5
 ```
 f hat eine Bombe platziert und p ist nach links gegangen.  
   
-4. Dann platziert Player2 eine Bombe und Player1 geht ein Feld nach oben:
+Dann platziert Player2 eine Bombe und Player1 geht ein Feld nach oben:
 ```text
 Runde: 2/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
 
@@ -201,7 +201,7 @@ Player1	2	i10 j0
 Player2	0	i7 j5
 ```
 
-5. Dann geht Player1 ein Feld nach rechts und Player2 nach oben:
+Dann geht Player1 ein Feld nach rechts und Player2 nach oben:
 ```text
 Runde: 3/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
 
@@ -232,7 +232,7 @@ Player1	3	i10 j1
 Player2	0	i6 j5
 ```
 
-6. Danach geht Player1 mit "w" ein Feld nach oben und Player2 mit "d" nach links:
+Danach geht Player1 mit "w" ein Feld nach oben und Player2 mit "d" nach links:
 ```text
 Runde: 4/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
 
@@ -263,7 +263,7 @@ Player1	4	i9 j1
 Player2	0	i6 j4
 ```
 
-7. Dann gehen beide Spieler wieder jeweils ein Feld hoch und jetzt zündet auch die zweite Bombe:
+Dann gehen beide Spieler wieder jeweils ein Feld hoch und jetzt zündet auch die zweite Bombe:
 ```text
 Runde: 5/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
 
