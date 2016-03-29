@@ -293,7 +293,7 @@ Name:	Punkte:	Feld:
 Player1	5	i8 j1
 Player2	0	i5 j4
 ```
-
+usw.  
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
