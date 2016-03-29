@@ -198,7 +198,8 @@ _|_|_|_|w|_|_|_|_|_|W|_|_|_|_|_|_|_|_|w|
 
 Name:	Punkte:	Feld:
 Player1	2	i10 j0
-Player2	0	i7 j5```
+Player2	0	i7 j5
+```
 
 5. Dann geht Player1 ein Feld nach rechts und Player2 nach oben:
 ```text
@@ -228,7 +229,8 @@ _|_|_|_|w|_|_|_|_|_|W|_|_|_|_|_|_|_|_|w|
 
 Name:	Punkte:	Feld:
 Player1	3	i10 j1
-Player2	0	i6 j5```
+Player2	0	i6 j5
+```
 
 6. Danach geht Player1 mit "w" ein Feld nach oben und Player2 mit "d" nach links:
 ```text
@@ -258,7 +260,8 @@ _|_|_|_|w|_|_|_|_|_|W|_|_|_|_|_|_|_|_|w|
 
 Name:	Punkte:	Feld:
 Player1	4	i9 j1
-Player2	0	i6 j4```
+Player2	0	i6 j4
+```
 
 
 ## Bomberman-Server
