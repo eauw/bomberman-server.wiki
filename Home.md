@@ -69,7 +69,8 @@ Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen d
 
 1. Nachdem sich die Spieler verbunden haben bekommt jeder Spieler den Spielstatus zurück:
 
-<pre>Runde: 1/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
+```text
+Runde: 1/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
 
 
 _|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|_|
@@ -95,7 +96,7 @@ _|_|_|_|w|_|_|_|_|_|W|_|_|_|_|_|_|_|_|w|
 
 Name:	Punkte:	Feld:
 Player1	0	i11 j0
-Player2	0	i7 j6</pre>
+Player2	0	i7 j6```
 
 2. Player 1 sendet "b" an den Server:
 <pre>Runde: 1/20, Spieleranzahl: 2, Spielfeldgröße: x 20 y 20, Cmd-Timeout: 1, 
