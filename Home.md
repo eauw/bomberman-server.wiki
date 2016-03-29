@@ -131,7 +131,7 @@ b
 b
 </pre>
 
-3. Player 2 sendet "a" an den Server:
+3. Player 2 sendet "a" an den Server. Beide Spieler erhalten den neuen Status nachdem die Befehle abgearbeitet wurden:
 <pre>a
 
 ***********************************************************
@@ -164,6 +164,8 @@ Name:	Punkte:	Feld:
 Player1	1	i11 j0
 Player2	0	i7 j5
 </pre>
+
+
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
