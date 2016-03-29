@@ -65,6 +65,10 @@ Bei ungültigen Befehlen geschieht nichts.
 **Ausnahmen:**  
 Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen die Bombe stattdessen auf die eigene Position. Wenn die eigene Reichweite 4 beträgt, man aber z.B. b7w sendet wird die nächsthöchste Reichweite verwendet, also b4w.  
 
+## Beispiel  
+
+1. Nachdem sich die Spieler verbunden haben bekommt jeder Spieler den Spielstatus zurück:
+
 
 ## Bomberman-Server
 Der Server wird in Go (1.6) programmiert.  
