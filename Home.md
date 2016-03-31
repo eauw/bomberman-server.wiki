@@ -67,6 +67,18 @@ Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen d
 
 ## Beispiel  
 
+**Legende:**  
+P: min. 1 Spieler  
+B: aktive Bombe  
+w: zerstörbare Wand
+W: unzerstörbare Wand  
+b: Special um die Anzahl verfügbarer Bomben zu erhöhen  
+r: Special um die Reichweite des Bombenstrahls zu erhöhen  
+h: Aluhut zur vorübergehenden Resistenz gegen Bombenstahlen  
+*: Explosion  
+_: frei  
+|: Trennstrich  
+  
 Nachdem sich die Spieler verbunden haben bekommt jeder Spieler den Spielstatus zurück:
 
 ```text
