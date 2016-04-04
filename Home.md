@@ -70,14 +70,14 @@ Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen d
 **Legende:**  
 p: 1 Spieler  
 P: mehrere Spieler gleichzeitig  
-B: aktive Bombe  
+B: aktive (tickende) Bombe  
 w: zerstörbare Wand
 W: unzerstörbare Wand  
 b: Special um die Anzahl verfügbarer Bomben zu erhöhen  
 r: Special um die Reichweite des Bombenstrahls zu erhöhen  
-h: Aluhut zur vorübergehenden Resistenz gegen Bombenstahlen  
+h: Aluhut zur vorübergehenden Resistenz gegen Bombenstrahlen  
 *: Explosion  
-_: frei  
+_: freies Feld  
 |: Trennstrich  
   
 Nachdem sich die Spieler verbunden haben bekommt jeder Spieler den Spielstatus zurück:
