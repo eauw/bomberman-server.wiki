@@ -67,8 +67,9 @@ Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen d
 
 ## Beispiel  
 
-**Legende:**  
-P: min. 1 Spieler  
+**Legende:** 
+p: 1 Spieler 
+P: mehrere Spieler gleichzeitig  
 B: aktive Bombe  
 w: zerstörbare Wand
 W: unzerstörbare Wand  
