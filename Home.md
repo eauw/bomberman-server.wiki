@@ -58,7 +58,8 @@ Folgende Befehle kann der Server verarbeiten:
 | d             | nach rechts gehen                   |                            |
 | b[i][d]       | Bombe i Felder in Richtung d werfen | b3w für 4 Felder nach oben |
 | n             | nichts tun                          |                            |
-| q             | Verbindung zu Server trennen        |                            |
+| q             | Verbindung zu Server trennen        |                            |  
+| name:[str]    | Spielernamen festlegen              |                            |  
   
 Bei ungültigen Befehlen geschieht nichts.  
   
