@@ -71,6 +71,7 @@ Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen d
 **Legende:**  
 p: 1 Spieler  
 P: mehrere Spieler gleichzeitig  
+f: Fuchs  
 B: aktive (tickende) Bombe  
 w: zerstörbare Wand
 W: unzerstörbare Wand  
