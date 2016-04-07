@@ -56,7 +56,7 @@ Folgende Befehle kann der Server verarbeiten:
 | a             | nach links gehen                    |                            |
 | s             | nach unten gehen                    |                            |
 | d             | nach rechts gehen                   |                            |
-| b[i][d]       | Bombe i Felder in Richtung d werfen | b3w für 4 Felder nach oben |
+| b[d]          | Bombe i Felder in Richtung d werfen | bw für 1 Feld nach oben, b für eigenes Feld    |  
 | n             | nichts tun                          |                            |
 | q             | Verbindung zu Server trennen        |                            |  
 | name:[str]    | Spielernamen festlegen              |                            |  
