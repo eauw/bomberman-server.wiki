@@ -66,7 +66,11 @@ Bei ungültigen Befehlen geschieht nichts.
 **Ausnahmen:**  
 Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen die Bombe stattdessen auf die eigene Position. Wenn die eigene Reichweite 4 beträgt, man aber z.B. b7w sendet wird die nächsthöchste Reichweite verwendet, also b4w.  
 
-## Beispiel  
+## Verbindung zum Server
+Nachdem der Client eine Verbindung mit dem Server hergestellt hat bekommt er eine ID und einen Spielernamen mitgeteilt: "YourID:xxxxxxxx\nYourName:Player1\n".  
+Die ID ist ein 8-stelliger String der zur Identifikation des Clients dient.  
+
+### Beispiel  
 
 **Legende:**  
 p: 1 Spieler  
