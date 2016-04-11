@@ -1,5 +1,8 @@
 ## Bomberman-Server
-Der Server wird in Go (1.6) programmiert.  
+Der Server wird in Go (1.6) entwickelt. Daher muss zuerst Go installiert werden um den Server ausführen zu können.
+  
+[Go installieren](https://golang.org/doc/install)  
+  
 Beispiel-Workspace:  
 $HOME/go/src/bomberman-server (bomberman-server-directory)  
  
