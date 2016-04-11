@@ -7,9 +7,12 @@ Nachdem Go installiert und der GOPATH gesetzt wurde muss man im Go-Workspace ein
 
 Beispiel-Workspace:  
 ```text
-echo $GOPATH
+$ echo $GOPATH
 ```
--> ~/go/  
+```text
+~/go/
+```
+
 $GOPATH/src/bomberman-server (bomberman-server-directory)  
  
 1. Anwendung bauen: $ go install <bomberman-server-directory>
