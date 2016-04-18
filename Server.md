@@ -52,3 +52,8 @@ Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen d
 ## Verbindung zum Server
 Nachdem der Client eine Verbindung mit dem Server hergestellt hat bekommt er eine ID und einen Spielernamen mitgeteilt: "YourID:xxxxxxxx\nYourName:Player1\n".  
 Die ID ist ein 8-stelliger String der zur Identifikation des Clients dient. 
+
+Eine Sekunde nachdem sich alle Spieler verbunden haben beginnt das Spiel.  
+
+**Spielernamen setzen**  
+Bevor das eigentliche Spiel beginnt also nach Verbindungsherstellung zum Server kann man "name:[gewünschter Name]" an den Server senden um einen Spielernamen festzulegen.
