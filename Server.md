@@ -29,8 +29,13 @@ $ echo $GOPATH
 $GOPATH/src/bomberman-server (bomberman-server-directory)  
  
 Anwendung bauen:  
+
 ```text
-$ go install <bomberman-server-directory>
+(Methode 1) $ go install github.com/eauw/bomberman-server
+```
+
+```text
+(Methode 2) $ go install <bomberman-server-directory>
 ```
 Server starten:  
 ```text
