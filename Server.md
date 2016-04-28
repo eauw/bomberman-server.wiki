@@ -3,13 +3,25 @@ Der Server wird in Go (1.6) entwickelt. Daher muss zuerst Go installiert werden 
   
 [Go installieren](https://golang.org/doc/install)  
   
-Nachdem Go installiert und der GOPATH gesetzt wurde muss man im Go-Workspace einen Ordner "src" erstellen und kann dort den Bomberman-Server hineinklonen.  
+Nachdem Go installiert und der GOPATH gesetzt wurde sollte man im Verzeichnis $GOPATH/ ein Verzeichnis "src" anlegen. Nun kann das bomberman-server-Repository heruntergeladen werden.  
+
+Methode 1  
+in $GOPATH ausführen:  
+```
+$ go get github.com/eauw/bomberman-server
+```
+
+Dadurch wird das Repository automatisch nach $GOPATH/src/github.com/eauw/bomberman-server geladen.  
+
+Methode 2  
+Repository per Git nach $GOPATH/src/bomberman-server klonen.
 
 Beispiel-Workspace:  
 GOPATH ausgeben lassen:  
 ```text
 $ echo $GOPATH
 ```
+
 ```text
 ~/go/
 ```
