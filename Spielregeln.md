@@ -13,7 +13,6 @@ Ein Spieler ist ein Bot, der an den Server angemeldet wurde, und mit seiner impl
 **Fuchs**  
 Anfangs wird ein Spieler per Zufall (zumindest aus Sicht der Spieler) zum Fuchs und kassiert pro Runde Punkte. Wird er von einem anderen Spieler gefangen, wird dieser andere Spieler zum Fuchs und an eine andere, freie Position im Spielfeld teleportiert. Fangen mehrere Spieler den Fuchs gleichzeitig (d.h. in der selben Runde) wird der Spieler zum Fuchs, dessen Befehl am schnellsten eingegeben wurde. Dies ist der einzige Fall, bei dem die Geschwindikeit eine Rolle spielt (abgesehen vom Runden-Timeout).
 
-
 **Map**  
 Die Map (gesamtes Spielfeld) ist eine rechteckige Karte bestehend aus einer vorgegebenen Anzahl Felder. Bots müssen mit beliebigen Grössen klar kommen, aber es wird sich wahrscheinlich im Bereich 10x10 - 100x100 bewegen. Ein Feld ist entweder frei (_), eine unzerstörbare Wand (W), oder ein mit Bomben zerstörbares Hindernis (w). Spieler können nur freie Felder betreten. Es können mehrere Spieler gleichzeitig auf dem selben freien Feld stehen. Ein Feld kann ein Special beinhalten, das von Spielern eingesammelt werden kann und dann verschwindet. Berühren zwei Spieler in der selben Runde das gleice Special so wird es ihnen allen gutgeschrieben. Zerstörbare Hindernisse können auch Specials freilegen. Specials werden durch Bomben zerstört aber im Spielverlauf immer wieder an zufälligen Positionen neu erzeugt. 
 
@@ -31,6 +30,9 @@ Folgende Specials gibts es:
 **Wände**  
 - Zerstörbare Wände (w): Können durch Bombenstrahlen vernichtet werden und ggf. ein Special freilegen
 - Unzerstörbare Wände (W): Können nicht vernichtet werden und somit als permaneter Schutz dienen
+
+**Kommandos**
+Siehe Tabelle hier: [Server](https://github.com/eauw/bomberman-server/wiki/Server).
 
 **Ende**  
 Das Spiel endet nach der vorgegebenen Anzahl Runden (TBD).
