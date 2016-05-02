@@ -78,10 +78,10 @@ Bevor das eigentliche Spiel beginnt also nach Verbindungsherstellung zum Server 
 
 **Zeitliche Abfolge**
 Die Einzelnen Events werden vom Server in dieser Reihenfolge ausgewertet:
-1. Bomben werfen
-2. Bewegungen ausführen
-3. Fuchs gefangen? Wenn ja, wechseln und neuen Fuchs versetzen
-4. Specials einsammeln & aktivieren (bzw. deaktivieren)
-6. Bomben explodieren inkl. aller Kettenreaktionen und Effekte auswerten
-7. Eingefrorene Spieler ggf. wieder aktivieren
-8. Neue Specials erzeugen
+* Bomben werfen
+* Bewegungen ausführen
+* Fuchs gefangen? Wenn ja, wechseln und neuen Fuchs versetzen
+* Specials einsammeln & aktivieren (bzw. deaktivieren)
+* Bomben explodieren inkl. aller Kettenreaktionen und Effekte auswerten
+* Eingefrorene Spieler ggf. wieder aktivieren
+* Neue Specials erzeugen
