@@ -51,16 +51,12 @@ Prinzipiell kann ein angemeldeter Bot/Spieler ein einfacher Telnet-Client sein d
 Folgende Befehle kann der Server verarbeiten:  
 
 | Zeichen       | Befehl                              | Kommentar                  |
-| ------------- |:-----------------------------------:|:--------------------------:|
+| ------------- |:-----------------------------------:|:---------------------------|
 | w             | nach oben gehen                     |                            |
 | a             | nach links gehen                    |                            |
 | s             | nach unten gehen                    |                            |
 | d             | nach rechts gehen                   |                            |
-| bND           | Bombe N Felder in Richtung D werfen | b3w für 3 Felder nach oben, b für eigenes Feld (oder auch z.B. b0a...). Über Wände, Bomben oder andere Spieler kann   
-nicht geworfen werden. Entspricht ungefähr   
-http://de.bomberman.wikia.com/wiki/Bomben-Kick, wird jedoch sofort   
-ausgelöst, ohne dass erst noch gegen eine liegende Bombe getreten werden    
-muss (oder kann).   
+| bND           | Bombe N Felder in Richtung D werfen | b3w für 3 Felder nach oben, b für eigenes Feld (oder auch z.B. b0a...). Über Wände, Bomben oder andere Spieler kann nicht geworfen werden. Entspricht ungefähr http://de.bomberman.wikia.com/wiki/Bomben-Kick, wird jedoch sofort ausgelöst, ohne dass erst noch gegen eine liegende Bombe getreten werden muss (oder kann). (Achtung: implementierung aktuell noch nicht funktional!)  
     |  
 | n             | nichts tun                          | = eine Runde aussetzen; identisch zu tatsächlich bis zum Timeout warten                           |
 | q             | Verbindung zu Server trennen        |                            |  
