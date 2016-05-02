@@ -65,13 +65,23 @@ Folgende Befehle kann der Server verarbeiten:
 Bei ungültigen Befehlen geschieht nichts.  
   
 **Ausnahmen:**  
-Alle nichteindeutigen Befehle zum Werfen einer Bombe (z.B. b1n oder b2u) legen die Bombe stattdessen auf die eigene Position. Wenn die eigene Reichweite 4 beträgt, man aber z.B. b7w sendet wird die nächsthöchste Reichweite verwendet, also b4w.  
+Alle fehlerhaften Befehle zum Werfen einer Bombe (z.B. b2u) legen die Bombe stattdessen auf die eigene Position. 
 
 ## Verbindung zum Server
 Nachdem der Client eine Verbindung mit dem Server hergestellt hat bekommt er eine ID und einen Spielernamen mitgeteilt: "YourID:xxxxxxxx\nYourName:Player1\n".  
-Die ID ist ein 8-stelliger String der zur Identifikation des Clients dient. 
+Die ID ist ein 8-stelliger String der zur Identifikation des Clients dient. Kann aktuell ignoriert werden.
 
 Eine Sekunde nachdem sich alle Spieler verbunden haben beginnt das Spiel.  
 
 **Spielernamen setzen**  
-Bevor das eigentliche Spiel beginnt also nach Verbindungsherstellung zum Server kann man "name:[gewünschter Name]" an den Server senden um einen Spielernamen festzulegen.
+Bevor das eigentliche Spiel beginnt also nach Verbindungsherstellung zum Server kann man "name:[gewünschter Name]" an den Server senden um einen Spielernamen festzulegen. Wird zukünftig zu jeder Zeit möglich sein, aber natürlich nur genau ein mal pro Spieler.
+
+**Zeitliche Abfolge**
+Die Einzelnen Events werden vom Server in dieser Reihenfolge ausgewertet:
+1. Bomben werfen
+2. Bewegungen ausführen
+3. Fuchs gefangen? Wenn ja, wechseln und neuen Fuchs versetzen
+4. Specials einsammeln & aktivieren (bzw. deaktivieren)
+6. Bomben explodieren inkl. aller Kettenreaktionen und Effekte auswerten
+7. Eingefrorene Spieler ggf. wieder aktivieren
+8. Neue Specials erzeugen
