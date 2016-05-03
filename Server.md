@@ -56,7 +56,7 @@ Folgende Befehle kann der Server verarbeiten:
 | a             | nach links gehen                    |                            |
 | s             | nach unten gehen                    |                            |
 | d             | nach rechts gehen                   |                            |
-| bND           | Bombe N Felder in Richtung D werfen | b3w für 3 Felder nach oben, b für eigenes Feld (oder auch z.B. b0a...). Über Wände, Bomben oder andere Spieler kann nicht geworfen werden. Entspricht ungefähr http://de.bomberman.wikia.com/wiki/Bomben-Kick, wird jedoch sofort ausgelöst, ohne dass erst noch gegen eine liegende Bombe getreten werden muss (oder kann). (Achtung: implementierung aktuell noch nicht funktional!)  
+| bND           | Bombe N Felder in Richtung D werfen | b3w für 3 Felder nach oben, b für eigenes Feld (oder auch z.B. b0a...). Über Wände, Bomben oder andere Spieler kann nicht geworfen werden. Entspricht ungefähr http://de.bomberman.wikia.com/wiki/Bomben-Kick, wird jedoch sofort ausgelöst, ohne dass erst noch gegen eine liegende Bombe getreten werden muss (oder kann). (Achtung: wenn hier Syntaxfehler gemacht werden oder direkt gegen eine Wand geworfen wird, dann fällt einem die Bombe kommentarlos vor die eigenen Füße!)  
     |  
 | n             | nichts tun                          | = eine Runde aussetzen; identisch zu tatsächlich bis zum Timeout warten                           |
 | q             | Verbindung zu Server trennen        |                            |  
