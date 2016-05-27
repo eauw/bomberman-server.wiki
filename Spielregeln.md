@@ -37,7 +37,8 @@ Siehe Tabelle hier: [Server](https://github.com/eauw/bomberman-server/wiki/Serve
 **Ende**  
 Das Spiel endet nach der vorgegebenen Anzahl Runden (TBD).
 
-**Zeiten**
+
+**Zeiten** 
 Aktueller Stand, was wie lange dauert:
 - bis eine Bombe explodiert: 5 Runden
 - wie lange man von einer Explosion gelähmt ist: 3 Runden
