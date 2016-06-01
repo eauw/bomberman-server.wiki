@@ -25,7 +25,7 @@ Specials werden zufällig auf dem Spielfeld verteilt und können von Spielern ei
 Folgende Specials gibts es:  
 - Bombenstrahlreichweite erhöhen (um je 1)
 - Anzahl der Bomben erhöhen (um je 1)
-- vorübergehender Schutz vor Bombenstrahl (für X Runden (TBD)
+- vorübergehender Schutz vor Bombenstrahl (für X Runden (TBD), Standard: 20)
 
 **Wände**  
 - Zerstörbare Wände (w): Können durch Bombenstrahlen vernichtet werden und ggf. ein Special freilegen
